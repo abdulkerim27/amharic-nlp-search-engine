@@ -1,11 +1,11 @@
 # ሀሆን (HAHON) — የአማርኛ ቋንቋ ማቀነባበሪያና ፍለጋ አልጎሪዝም
 ### Amharic NLP Search Engine
 
-[![Python](https://shields.io)](https://python.org)
-[![FastAPI](https://shields.io)](https://tiangolo.com)
-[![License](https://shields.io)](#️-የባለቤትነት-መብት-እና-ላይሰንስ-license)
+![Python](https://shields.io)
+![FastAPI](https://shields.io)
+![License](https://shields.io)
 
-**ሀሆን (ሀገር ሀሳቡ ይሄን ይሆን መማርን መማር)** በፓይተን (**FastAPI**) እና በሳይንሳዊ የአማርኛ የቋንቋ ሕጎች (**Amharic NLP**) ላይ ተመስርቶ የተሠራ ዘመናዊ የፍለጋ አልጎሪዝም (Search Engine) ነው።
+**ሀሆን (ሀገር ሀሳቡ ይሄን ይሆን መማርን መማር)** በፓይተን (FastAPI) እና በሳይንሳዊ የአማርኛ የቋንቋ ሕጎች (Amharic NLP) ላይ ተመስርቶ የተሠራ ዘመናዊ የፍለጋ አልጎሪዝም (Search Engine) ነው።
 
 ---
 
@@ -14,7 +14,7 @@
 
 ### ዋና ዋና ባሕርያት (Key Features)
 * **የሞክሼ ፊደላት ማስተካከያ (Homophone Normalization):** ተመሳሳይ ድምፅ ያላቸውን የአማርኛ ፊደላት (ለምሳሌ፡ `ሀ፣ ሐ፣ ኀ` / `ሰ፣ ሠ` / `አ፣ ዐ` / `ጸ፣ ፀ`) በራሱ በማመሳሰል ትክክለኛውን የፍለጋ ውጤት ያቀርባል።
-* **ፈጣን የኤፒአይ አገልግሎት (High-Performance API):** በ **FastAPI** የተገነባ በመሆኑ ፈጣን እና ቀልጣፋ ምላሽ ይሰጣል።
+* **ፈጣን የኤፒአይ አገልግሎት (High-Performance API):** በ FastAPI የተገነባ በመሆኑ ፈጣን እና ቀልጣፋ ምላሽ ይሰጣል።
 * **የተጠቃሚ ደኅንነት (User Authentication):** በ `main.py` ውስጥ የተካተተ የመለያና የደኅንነት ማረጋገጫ ሥርዓት አለው።
 * **የጽሑፍ ትንተና (Amharic Text Processing):** ረዣዥም የአማርኛ ጽሑፎችንና ታሪካዊ/ፍልስፍናዊ ሰነዶችን በብቃት የመተንተን አቅም አለው።
 
@@ -22,9 +22,9 @@
 
 ## 🛠️ የተገነባባቸው ቴክኖሎጂዎች (Tech Stack)
 * **Language:** Python 3.x
-* **Framework:** FastAPI
+* **Framework:** FastAPI & Uvicorn
 * **NLP Engine:** Custom Amharic Linguistic Rules (`amharicNLP`)
-* **Deployment:** Procfile-ready (ለ Cloud Hosting የተዘጋጀ)
+* **Deployment:** `Procfile`-ready (ለ Cloud Hosting የተዘጋጀ)
 
 ---
 
@@ -32,35 +32,35 @@
 
 ይህንን ፕሮጀክት በራስዎ ኮምፒውተር (Local Machine) ላይ ለማስኬድ የሚከተሉትን ደረጃዎች ይከተሉ፦
 
-1. **ሪፖዚቶሪውን ይቅዱ (Clone the repository):**
-   ```bash
-   git clone https://github.com
-   cd amharic-nlp-search-engine
-   ```
+**1. ሪፖዚቶሪውን ይቅዱ (Clone the repository):**
+```bash
+git clone https://github.com
+cd amharic-nlp-search-engine
+```
 
-2. **ቨርቹዋል ኢንቫይሮመንት ይፍጠሩ (Create Virtual Environment):**
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # ለ Linux/Mac
-   venv\Scripts\activate     # ለ Windows
-   ```
+**2. ቨርቹዋል ኢንቫይሮመንት ይፍጠሩ (Create Virtual Environment):**
+```bash
+python -m venv venv
+source venv/bin/activate  # ለ Linux/Mac
+venv\Scripts\activate     # ለ Windows
+```
 
-3. **አስፈላጊ ፓኬጆችን ይጫኑ (Install Dependencies):**
-   ```bash
-   pip install fastapi uvicorn
-   # ሌሎች በ requirements.txt ውስጥ ያሉ ፓኬጆች ካሉ፦
-   # pip install -r requirements.txt
-   ```
+**3. አስፈላጊ ፓኬጆችን ይጫኑ (Install Dependencies):**
+```bash
+pip install fastapi uvicorn
+# ሌሎች በ requirements.txt ውስጥ ያሉ ፓኬጆች ካሉ፦
+# pip install -r requirements.txt
+```
 
-4. **ሰርቨሩን ያስነሱ (Run the Server):**
-   ```bash
-   uvicorn main:app --reload
-   ```
-   ሰርቨሩ ከተነሳ በኋላ በብራውዘርዎ `http://127.0.0` ላይ በመግባት የAPI ሰነዱን (Swagger UI) መመልከት ይችላሉ።
+**4. ሰርቨሩን ያስነሱ (Run the Server):**
+```bash
+uvicorn main:app --reload
+```
+ሰርቨሩ ከተነሳ በኋላ በብራውዘርዎ `http://127.0.0` ላይ በመግባት የ API ሰነዱን (Swagger UI) መመልከት ይችላሉ።
 
 ---
 
-## 📡 የAPI አጠቃቀም ምሳሌዎች (API Endpoints)
+## 📡 የ API አጠቃቀም ምሳሌዎች (API Endpoints)
 
 ### 1. የተጠቃሚ መለያ ማረጋገጫ (Authentication)
 ወደ ፍለጋ ሲስተሙ ለመግባት በመጀመሪያ የይለፍ ፈቃድ (Token) ማግኘት ያስፈልጋል፦
@@ -68,7 +68,6 @@
 
 ### 2. የአማርኛ ፍለጋ (Amharic Search Endpoint)
 ተጠቃሚው ሞክሼ ፊደላትን አቀያይሮ ቢጽፍም አልጎሪዝሙ አስተካክሎ ውጤቱን ያመጣል፦
-
 * **Endpoint:** `GET /search`
 * **Query Parameter:** `q` (የሚፈለገው ቃል ወይም ሐረግ)
 
@@ -108,7 +107,6 @@ curl -X 'GET' \
 ---
 
 ## ⚖️ የባለቤትነት መብት እና ላይሰንስ (License)
-
 **Copyright © 2026 Abdulkerim Musa. All rights reserved.**
 
-ይህ ሶፍትዌር እና አልጎሪዝም የግል የፈጠራ ሥራ (**Proprietary Software**) በመሆኑ፣ የባለቤቱ ይፋዊ የጽሑፍ ፈቃድ ሳይኖር ሙሉውንም ሆነ ከፊል የኮድ መዋቅሩን መቅዳት፣ ማሻሻል፣ ለሌላ ምርት መጠቀም ወይም ለንግድ ማዋል በሕግ ያስቀጣል።
+ይህ ሶፍትዌር እና አልጎሪዝም የግል የፈጠራ ሥራ (Proprietary Software) በመሆኑ፣ የባለቤቱ ይፋዊ የጽሑፍ ፈቃድ ሳይኖር ሙሉውንም ሆነ ከፊል የኮድ መዋቅሩን መቅዳት፣ ማሻሻል፣ ለሌላ ምርት መጠቀም ወይም ለንግድ ማዋል በሕግ ያስቀጣል።
