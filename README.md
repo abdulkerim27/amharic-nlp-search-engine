@@ -19,7 +19,8 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-ሰርቨሩ ከተነሳ በኋላ `http://127.0.0` ላይ የAPI ሰነዱን መመልከት ይቻላል።
+ሰርቨሩ ከተነሳ በኋላ http://127.0.0
+(http://127.0.0) ላይ የAPI ሰነዱን መመልከት ይቻላል።
 
 ## የAPI ምላሽ ምሳሌ (JSON)
 ```json
