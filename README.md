@@ -1,85 +1,27 @@
 # ሀሆን (HAHON) — የአማርኛ ቋንቋ ማቀነባበሪያና ፍለጋ አልጎሪዝም
-### Amharic NLP Search Engine
+### ሀ ገር ሀ ሳቡ ይሄን ይህን ይሆን መማርን መማር (Amharic NLP Search Engine)
 
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![License](https://shields.io)
+**ሀሆን (HAHON)** በፓይተን (`FastAPI`) እና በአማርኛ የስነ-ልሳን ሕጎች ላይ ተመሥርቶ የተሠራ የፍለጋና የጽሑፍ ትንተና አገልግሎት ነው።
 
-**ሀሆን (ሀገር ሀሳቡ ይሄን ይሆን መማርን መማር)** በፓይተን (FastAPI) እና በሳይንሳዊ የአማርኛ የቋንቋ ሕጎች (Amharic NLP) ላይ ተመስርቶ የተሠራ ዘመናዊ የፍለጋ አልጎሪዝም (Search Engine) ነው።
+## ዋና ዋና ባሕርያት (Key Features)
+- **የሞክሼ ፊደላት ማመሳሰል (Homophone Normalization):** ተመሳሳይ ድምፅ ያላቸውን ፊደላት  ከፍለጋ በፊት ወደ ስድር መደበኛ ቅርጽ ይቀይራል (መሪና ተከታይ ባዶ ክፍተቶችን በማጽዳት)።
+- **ፈጣን የኤፒአይ አገልግሎት (FastAPI):** በ`POST /login` (ወይም `POST /token`) የይለፍ ፈቃድ ሰጥቶ በ`GET /search?q=...` የአማርኛ ፍለጋ ምላሽ ይሰጣል።
+- **የጽሑፍ ትንተና:** ረዣዥም ታሪካዊ፣ ፍልስፍናዊና ትምህርታዊ የአማርኛ ሰነዶችን ለመተንተን የተዘጋጀ።
 
----
-
-## 📌 ስለ አልጎሪዝሙ መግለጫ (Overview)
-ይህ ሲስተም ተጠቃሚዎች በአማርኛ ቋንቋ መረጃ ሲፈልጉ የሚፈጠሩ የፊደል አጻጻፍ ልዩነቶችን እና ግድፈቶችን በራሱ በማስተካከል፣ ከዳታቤዝ ውስጥ ትክክለኛውን ትርጉምና መረጃ ፈልጎ ማውጣት የሚችል የፈጠራ ሥራ ነው።
-
-### ዋና ዋና ባሕርያት (Key Features)
-* **የሞክሼ ፊደላት ማስተካከያ (Homophone Normalization):** ተመሳሳይ ድምፅ ያላቸውን የአማርኛ ፊደላት (ለምሳሌ፡ `ሀ፣ ሐ፣ ኀ` / `ሰ፣ ሠ` / `አ፣ ዐ` / `ጸ፣ ፀ`) በራሱ በማመሳሰል ትክክለኛውን የፍለጋ ውጤት ያቀርባል።
-* **ፈጣን የኤፒአይ አገልግሎት (High-Performance API):** በ FastAPI የተገነባ በመሆኑ ፈጣን እና ቀልጣፋ ምላሽ ይሰጣል።
-* **የተጠቃሚ ደኅንነት (User Authentication):** በ `main.py` ውስጥ የተካተተ የመለያና የደኅንነት ማረጋገጫ ሥርዓት አለው።
-* **የጽሑፍ ትንተና (Amharic Text Processing):** ረዣዥም የአማርኛ ጽሑፎችንና ታሪካዊ/ፍልስፍናዊ ሰነዶችን በብቃት የመተንተን አቅም አለው።
-
----
-
-## 🛠️ የተገነባባቸው ቴክኖሎጂዎች (Tech Stack)
-* **Language:** Python 3.x
-* **Framework:** FastAPI & Uvicorn
-* **NLP Engine:** Custom Amharic Linguistic Rules (`amharicNLP`)
-* **Deployment:** `Procfile`-ready (ለ Cloud Hosting የተዘጋጀ)
-
----
-
-## 🚀 ፕሮጀክቱን በኮምፒውተር ላይ ለማስነሳት (Installation & Setup)
-
-ይህንን ፕሮጀክት በራስዎ ኮምፒውተር (Local Machine) ላይ ለማስኬድ የሚከተሉትን ደረጃዎች ይከተሉ፦
-
-**1. ሪፖዚቶሪውን ይቅዱ (Clone the repository):**
+## በኮምፒውተር ላይ ለማስነሳት (Installation & Setup)
 ```bash
 git clone https://github.com
 cd amharic-nlp-search-engine
-```
-
-**2. ቨርቹዋል ኢንቫይሮመንት ይፍጠሩ (Create Virtual Environment):**
-```bash
 python -m venv venv
-source venv/bin/activate  # ለ Linux/Mac
-venv\Scripts\activate     # ለ Windows
-```
-
-**3. አስፈላጊ ፓኬጆችን ይጫኑ (Install Dependencies):**
-```bash
-pip install fastapi uvicorn
-# ሌሎች በ requirements.txt ውስጥ ያሉ ፓኬጆች ካሉ፦
-# pip install -r requirements.txt
-```
-
-**4. ሰርቨሩን ያስነሱ (Run the Server):**
-```bash
+source venv/bin/activate        # Linux/Mac
+venv\Scripts\activate           # Windows
+pip install -r requirements.txt
 uvicorn main:app --reload
 ```
-ሰርቨሩ ከተነሳ በኋላ በብራውዘርዎ `http://127.0.0` ላይ በመግባት የ API ሰነዱን (Swagger UI) መመልከት ይችላሉ።
 
----
+ሰርቨሩ ከተነሳ በኋላ `http://127.0.0` ላይ የAPI ሰነዱን መመልከት ይቻላል።
 
-## 📡 የ API አጠቃቀም ምሳሌዎች (API Endpoints)
-
-### 1. የተጠቃሚ መለያ ማረጋገጫ (Authentication)
-ወደ ፍለጋ ሲስተሙ ለመግባት በመጀመሪያ የይለፍ ፈቃድ (Token) ማግኘት ያስፈልጋል፦
-* **Endpoint:** `POST /login` (ወይም `POST /token`)
-
-### 2. የአማርኛ ፍለጋ (Amharic Search Endpoint)
-ተጠቃሚው ሞክሼ ፊደላትን አቀያይሮ ቢጽፍም አልጎሪዝሙ አስተካክሎ ውጤቱን ያመጣል፦
-* **Endpoint:** `GET /search`
-* **Query Parameter:** `q` (የሚፈለገው ቃል ወይም ሐረግ)
-
-**የጥያቄ ምሳሌ (Request Example):**
-```bash
-curl -X 'GET' \
-  'http://127.0.0' \
-  -H 'Authorization: Bearer <YOUR_ACCESS_TOKEN>'
-```
-*(ማሳሰቢያ፡ ተጠቃሚው `ሐገር ሠላም` ወይም `ኀገር ሰላም` ብሎ ቢጽፍም ተመሳሳይ ውጤት ያገኛል።)*
-
-**የምላሽ ምሳሌ (Response Example - JSON):**
+## የAPI ምላሽ ምሳሌ (JSON)
 ```json
 {
   "status": "success",
@@ -96,17 +38,12 @@ curl -X 'GET' \
 }
 ```
 
----
+## የፈጠራው ባለቤት (Author)
+- **ስም:** አብዱልከሪም ሙሳ አህመድ (Abdulkerim Mussa Ahmed)
+- **አድራሻ:** ቢሾፍቱ፣ ኢትዮጵያ (Bishoftu, Ethiopia)
+- **GitHub:** `@abdulkerim27`
+- **ዓመተ ምሕረት:** 2026 G.C.
 
-## 👤 የፈጠራው ባለቤት (Author)
-* **ስም:** አብዱልከሪም ሙሳ (Abdulkerim Musa)
-* **GitHub:** [@abdulkerim27](https://github.com)
-* **ዓመተ ምሕረት:** 2026 G.C.
-* **ሀገር:** ኢትዮጵያ (Ethiopia) 🇪🇹
-
----
-
-## ⚖️ የባለቤትነት መብት እና ላይሰንስ (License)
-**Copyright © 2026 Abdulkerim Musa. All rights reserved.**
-
-ይህ ሶፍትዌር እና አልጎሪዝም የግል የፈጠራ ሥራ (Proprietary Software) በመሆኑ፣ የባለቤቱ ይፋዊ የጽሑፍ ፈቃድ ሳይኖር ሙሉውንም ሆነ ከፊል የኮድ መዋቅሩን መቅዳት፣ ማሻሻል፣ ለሌላ ምርት መጠቀም ወይም ለንግድ ማዋል በሕግ ያስቀጣል።
+## የባለቤትነት መብት እና ፈቃድ (License)
+**Copyright © 2026 Abdulkerim Mussa Ahmed. All rights reserved.**
+ይህ ሶፍትዌር እና አልጎሪዝም የግል የፈጠራ ሥራ (Proprietary Software) በመሆኑ፣ የባለቤቱ ይፋዊ የጽሑፍ ፈቃድ ሳይኖር ሙሉውንም ሆነ ከፊል የኮድ መዋቅሩን መቅዳት፣ ማሻሻል፣ ለሌላ ምርት መጠቀም ወይም ለንግድ ማዋል አይፈቀድም።
